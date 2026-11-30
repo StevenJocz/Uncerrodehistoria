@@ -1,0 +1,6 @@
+.site-footer{display:block;padding:0;background:#17382b;color:#f9edd9;font-family:'Lato',sans-serif}
+.footer-main{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding:3.5rem 5.5%}
+.footer-main strong{font-family:'Anton',Impact,sans-serif;font-size:1.35rem;letter-spacing:.04em}.footer-main p{margin:.5rem 0 0;color:#e7d9c4}
+.footer-main nav{display:flex;flex-wrap:wrap;gap:1.4rem}.footer-main a:hover{text-decoration:underline}
+.footer-credit{background:#111411;color:#c1c3bb;font:400 .78rem/1.5 'Lato',sans-serif;letter-spacing:.13em;padding:1rem 5.5%}.footer-credit span{padding:0 .45rem}
+@media(max-width:700px){.footer-main{align-items:start;flex-direction:column;padding:2.5rem 6%}.footer-credit{font-size:.7rem;padding:1rem 6%;letter-spacing:.08em}}

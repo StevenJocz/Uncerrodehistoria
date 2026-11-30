@@ -1,0 +1,49 @@
+services:
+  db:
+    container_name: cerro-historias-db
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?Configura POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Configura POSTGRES_PASSWORD}
+      POSTGRES_DB: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks:
+      - cerro
+  web:
+    container_name: cerro-historias-web
+    build:
+      context: .
+      args:
+        SITE_URL: ${SITE_URL:-https://uncerrodehistorias.com}
+        SITE_NOINDEX: ${SITE_NOINDEX:-false}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGPORT: 5432
+      PGUSER: ${POSTGRES_USER:?Configura POSTGRES_USER}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Configura POSTGRES_PASSWORD}
+      PGDATABASE: ${POSTGRES_DB:-cerro_historias}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:?Configura ADMIN_USERNAME}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Configura ADMIN_PASSWORD}
+      SESSION_SECRET: ${SESSION_SECRET:?Configura SESSION_SECRET}
+      ADMIN_COOKIE_SECURE: ${ADMIN_COOKIE_SECURE:-true}
+      SITE_URL: ${SITE_URL:-https://uncerrodehistorias.com}
+      SITE_NOINDEX: ${SITE_NOINDEX:-false}
+    ports:
+      - "${APP_BIND_ADDRESS:-127.0.0.1}:${APP_PORT:-3000}:3000"
+    networks:
+      - cerro
+volumes:
+  postgres_data:
+networks:
+  cerro:

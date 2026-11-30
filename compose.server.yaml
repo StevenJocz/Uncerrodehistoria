@@ -1,0 +1,9 @@
+services:
+  web:
+    networks:
+      - cerro
+      - proxy
+networks:
+  proxy:
+    external: true
+    name: nginx-proxy-manager_default

@@ -1,0 +1,164 @@
+[
+  {
+    "nombre": "Canto de Sol",
+    "sigla": "CS",
+    "comuna": "La Madera",
+    "direccion": "Cra 58 # 23-11 Cabañas",
+    "ig": "cantodesol",
+    "x": 15,
+    "y": 78
+  },
+  {
+    "nombre": "Fiore di Caffe",
+    "sigla": "FDC",
+    "comuna": "La Madera",
+    "direccion": "Cra 51 # 26b-25 Cabañas",
+    "ig": "dicaffe_fiore",
+    "x": 19,
+    "y": 82
+  },
+  {
+    "nombre": "Uva Café Bar",
+    "sigla": "UV",
+    "comuna": "La Madera",
+    "direccion": "Calle 32 # 55-03 gran avenida",
+    "ig": "uvacafebar",
+    "x": 23,
+    "y": 73
+  },
+  {
+    "nombre": "La Cafeteca",
+    "sigla": "LCT",
+    "comuna": "La Madera",
+    "direccion": "Calle 26B # 49-104 Metro mall",
+    "ig": "lacafetecatienda",
+    "x": 27,
+    "y": 76
+  },
+  {
+    "nombre": "Sorbos de Café",
+    "sigla": "SDC",
+    "comuna": "La Madera",
+    "direccion": "Cra. 55 #34-38, Obrero",
+    "ig": "sorbosdecafe__",
+    "x": 25,
+    "y": 63
+  },
+  {
+    "nombre": "Del Barrio Café",
+    "sigla": "DBC",
+    "comuna": "Santa Ana",
+    "direccion": "Cra. 59c #43-40, Salento",
+    "ig": "delbarrio.cafe",
+    "x": 17,
+    "y": 56
+  },
+  {
+    "nombre": "Celeste Brunch Café",
+    "sigla": "CEL",
+    "comuna": "Suárez",
+    "direccion": "Carrera 50 # 51-49, parque de Bello",
+    "ig": "celestebruchcafe",
+    "x": 37,
+    "y": 40
+  },
+  {
+    "nombre": "Casa Relato",
+    "sigla": "CR",
+    "comuna": "Suárez",
+    "direccion": "Calle 49 # 52-03, B. Central",
+    "ig": "casarelato",
+    "x": 32,
+    "y": 47
+  },
+  {
+    "nombre": "Solsticio Café Bistró",
+    "sigla": "SCB",
+    "comuna": "Suárez",
+    "direccion": "Cra. 52 # 47-14 Barrio Central",
+    "ig": "solsticio.cafe",
+    "x": 35,
+    "y": 52
+  },
+  {
+    "nombre": "Como en Casa",
+    "sigla": "CEC",
+    "comuna": "Suárez",
+    "direccion": "Carrera 49 # 54-47 Las Granias",
+    "ig": "como.encasa21",
+    "x": 29,
+    "y": 37
+  },
+  {
+    "nombre": "Relatos de Café",
+    "sigla": "RC",
+    "comuna": "Suárez",
+    "direccion": "Carrera 51# 48-06, Machester",
+    "ig": "relatosdecafe_",
+    "x": 34,
+    "y": 50
+  },
+  {
+    "nombre": "Arte dulce (La Mita)",
+    "sigla": "AD",
+    "comuna": "Suárez",
+    "direccion": "Calle 51#52-71, parque de Bello",
+    "ig": "artedulcecafeyhelado",
+    "x": 30,
+    "y": 44
+  },
+  {
+    "nombre": "El Quijote de Lamar",
+    "sigla": "QJ",
+    "comuna": "La Cumbre",
+    "direccion": "Cra. 59c #43-40, Salento",
+    "ig": "delbarrio.cafe",
+    "x": 15,
+    "y": 34
+  },
+  {
+    "nombre": "Alma Libre Coffee",
+    "sigla": "ALC",
+    "comuna": "Niquia",
+    "direccion": "Diagonal 55 #40-125 Local 139 Cacique",
+    "ig": "almalibre_coffee",
+    "x": 56,
+    "y": 33
+  },
+  {
+    "nombre": "Café 1030",
+    "sigla": "C1030",
+    "comuna": "Niquia",
+    "direccion": "Diagonal 50A #38-80 Plaza Billin",
+    "ig": "cafe1030_",
+    "x": 63,
+    "y": 37
+  },
+  {
+    "nombre": "El Café Niquia",
+    "sigla": "CN",
+    "comuna": "Niquia",
+    "direccion": "Diagonal 55 #44-65 Ciudad Niquia",
+    "ig": "elcafeniquia",
+    "x": 52,
+    "y": 32
+  },
+  {
+    "nombre": "El Barroco Café Bar",
+    "sigla": "BAR",
+    "comuna": "Niquia",
+    "direccion": "Diagonal 57 # 33-121 Niquia",
+    "ig": "elbarrococafebar",
+    "x": 61,
+    "y": 28
+  },
+  {
+    "nombre": "El Café Niquia la 62",
+    "sigla": "C62",
+    "comuna": "Niquia",
+    "direccion": "Diagonal 62 # 40-31",
+    "ig": "elcafeniquiala62",
+    "x": 54,
+    "y": 24
+  }
+]

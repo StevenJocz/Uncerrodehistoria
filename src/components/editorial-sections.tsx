@@ -1,0 +1,18 @@
+import type { CSSProperties } from 'react';
+import { getPosts, postHref } from '@/lib/posts';
+import type { HomeCopy } from '@/lib/site-copy';
+const socials = [
+  ['Instagram', 'https://www.instagram.com/uncerrodehistorias/'], ['TikTok', 'https://www.tiktok.com/@uncerrodehistorias'], ['Facebook', 'https://www.facebook.com/bellociudadartista'], ['YouTube', 'https://www.youtube.com/@uncerrodehistorias'], ['Spotify', 'https://open.spotify.com/show/2BRm8OCrABAqkupHn61xYc'],
+];
+
+export async function EditorialSections({ copy: c }: { copy: HomeCopy }) {
+  const posts = (await getPosts()).slice(0, 2);
+  return <>
+    <section className="editorial intro-editorial" id="trabajo"><div><p className="eyebrow">{c.introEtiqueta}</p><h2>{c.introTitulo}</h2></div><p>{c.introTexto}</p></section>
+    <section className="editorial featured" id="exposiciones"><div className="feature-art" role="img" aria-label="Collage inspirado en el paisaje de Bello"/><div><p className="eyebrow">{c.exposicionEtiqueta}</p><h2>{c.exposicionTitulo}</h2><p>{c.exposicionTexto}</p><a className="text-link" href="/exposiciones">Ver exposición →</a></div></section>
+    <section className="editorial blog-section" id="blog"><div className="section-title"><div><p className="eyebrow">{c.blogEtiqueta}</p><h2>{c.blogTitulo}</h2></div><a className="text-link" href="/blog">Ver el blog →</a></div><div className="post-grid">{posts.map(post => <a className="post" href={postHref(post.slug)} key={post.slug} style={{ '--post-image': post.image ? `url("${post.image.replace(/["\\\n\r]/g, '')}")` : 'none' } as CSSProperties}><span>{post.categories[0] || 'Historia'}</span><h3>{post.title}</h3><strong>Leer historia →</strong></a>)}</div></section>
+    <section className="editorial podcast-section" id="podcast"><div><p className="eyebrow">{c.podcastEtiqueta}</p><h2>{c.podcastTitulo}</h2><p>{c.podcastTexto}</p><a className="text-link" href="https://open.spotify.com/show/2BRm8OCrABAqkupHn61xYc">Todos los episodios →</a></div><div className="players"><iframe title="Un Cerro de Historias Podcast en Spotify" src="https://open.spotify.com/embed/show/2BRm8OCrABAqkupHn61xYc?utm_source=generator" height="180" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"/><iframe title="Videos de Un Cerro de Historias en YouTube" src="https://www.youtube.com/embed/videoseries?list=UUPAgv8_4x97wGQSzfhwU2cg" height="220" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen/></div></section>
+    <section className="editorial blog-section" id="mas"><div className="section-title"><div><p className="eyebrow">{c.trabajoEtiqueta}</p><h2>{c.trabajoTitulo}</h2></div></div><div className="post-grid"><a className="post" href="/servicios"><span>Trabajemos juntos</span><h3>Servicios</h3><strong>Plan de medios, producción audiovisual y cobertura de eventos →</strong></a><a className="post" href="/ruta-de-cafe"><span>Exploremos Bello</span><h3>Ruta de Café</h3><strong>Descubre los cafés del territorio →</strong></a><a className="post" href="/acerca-de-uch"><span>Quiénes somos</span><h3>Acerca de UCH</h3><strong>Conoce nuestra historia →</strong></a><a className="post" href="/contacto"><span>Conversemos</span><h3>Contacto</h3><strong>Cuéntanos tu historia →</strong></a></div></section>
+    <section className="editorial follow-section" id="redes"><p className="eyebrow">{c.redesEtiqueta}</p><h2>{c.redesTitulo}</h2><p>{c.redesTexto}</p><div className="social-links">{socials.map(([name, href]) => <a key={name} href={href} target="_blank" rel="noreferrer">{name} ↗</a>)}</div></section>
+  </>;
+}

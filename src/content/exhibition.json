@@ -1,0 +1,74 @@
+[
+  {
+    "nombre": "PARQUE PRINCIPAL - Alexander Pineda",
+    "anioAntes": "Sin Fecha",
+    "anioActual": "2025",
+    "fotoAntes": "/territorio/exposicion-1-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-1-fotoDespues.jpg",
+    "descripcion": "En comparación a lo actual, se logra observar lo fresco que se veía esa zona del parque en aquella época, muy pocos cables se notaban en la foto y sus calles como terrasería."
+  },
+  {
+    "nombre": "CAMINO AL ÁNGEL - Monica Lopera",
+    "anioAntes": "Sin Fecha",
+    "anioActual": "2025",
+    "fotoAntes": "/territorio/exposicion-2-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-2-fotoDespues.jpg",
+    "descripcion": "Camino al ángel."
+  },
+  {
+    "nombre": "ENTRADA A BELLO - Duvan Alzate",
+    "anioAntes": "Sin Fecha",
+    "anioActual": "2025",
+    "fotoAntes": "/territorio/exposicion-3-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-3-fotoDespues.jpg",
+    "descripcion": "Entrada a Bello."
+  },
+  {
+    "nombre": "ANTIGUOS TALLERES DEL FERROCARRIL - Gladys Arango Amaya",
+    "anioAntes": "2002",
+    "anioActual": "2025",
+    "fotoAntes": "/territorio/exposicion-4-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-4-fotoDespues.jpg",
+    "descripcion": "Muestra una vista parcial de los antiguos talleres del ferrocarril de Antioquia, en Bello. Una edificación de ladrillo a la vista con grandes ventanales metálicos que evocan la arquitectura industrial del siglo XX. La escena revela un proceso de restauración, donde el pasado y el presente se encuentran entre muros históricos, escombros y nueva vida."
+  },
+  {
+    "nombre": "53 AÑOS DESPUÉS... CON UN HELADO EN EL PARQUE - Omar Alzate",
+    "anioAntes": "70´",
+    "anioActual": "2025",
+    "fotoAntes": "/territorio/exposicion-5-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-5-fotoDespues.jpg",
+    "descripcion": "Mirar hacia atrás con nostalgia también hace parte de la memoria de nuestro territorio."
+  },
+  {
+    "nombre": "AVENIDA SUÁREZ - Camila Ibarra",
+    "anioAntes": "Sin fecha",
+    "anioActual": "2025",
+    "fotoAntes": "/territorio/exposicion-6-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-6-fotoDespues.jpg",
+    "descripcion": "La memoria no es solo recordar, es también la manera como un espacio conserva sus huellas. La Avenida Suárez es así, memoria viva de Bello."
+  },
+  {
+    "nombre": "ESQUINA CON HISTORIA - Alexander Pineda",
+    "anioAntes": "80´",
+    "anioActual": "2024",
+    "fotoAntes": "/territorio/exposicion-7-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-7-fotoDespues.jpg",
+    "descripcion": "Un bar que se conserva hace muchos años, en los que ha tenido unas cuantas mejoras estructurales."
+  },
+  {
+    "nombre": "CERRO QUITASOL - Maryory Castaño",
+    "anioAntes": "2019",
+    "anioActual": "2024",
+    "fotoAntes": "/territorio/exposicion-8-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-8-fotoDespues.jpg",
+    "descripcion": "Incendio Forestal Cerro Quitasol, 4 de enero de 2019. El Cerro Quitasol el 12 de noviembre de 2024."
+  },
+  {
+    "nombre": "CAMINO DE FÉ Y ORO - Alexander Pineda",
+    "anioAntes": "Sin Fecha",
+    "anioActual": "2025",
+    "fotoAntes": "/territorio/exposicion-9-fotoAntes.jpg",
+    "fotoDespues": "/territorio/exposicion-9-fotoDespues.jpg",
+    "descripcion": "Un antes y después de la iglesia."
+  }
+]
